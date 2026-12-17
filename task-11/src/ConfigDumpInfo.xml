@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.ОстаткиТоваров" id="a31513b4-c9fb-4f1d-af0d-aff591fcd21a" configVersion="90de519173cae445b2222b17efbf402200000000">
+			<Metadata name="AccumulationRegister.ОстаткиТоваров.Resource.Количество" id="21b83275-4f36-4405-a9b4-4fb7920cc659"/>
+			<Metadata name="AccumulationRegister.ОстаткиТоваров.Dimension.Товар" id="b7e95d87-1c4f-4382-9d28-fb35f8a97a78"/>
+			<Metadata name="AccumulationRegister.ОстаткиТоваров.Dimension.СрокГодности" id="b91bdafb-3207-4fe9-9ab6-84a6eca7ad4e"/>
+		</Metadata>
+		<Metadata name="Catalog.Товары" id="160323c5-7773-41c2-bed9-0025b8bd0f4a" configVersion="1bd2ad1e89400f47b8aeb84a862d597500000000"/>
+		<Metadata name="Configuration.Конфигурация" id="0c6fc8d6-cc69-4ac6-b70d-d5b472789378" configVersion="57a1366f6255624bb60b9642a6332a2b00000000"/>
+		<Metadata name="Document.Поступление" id="86fc7da6-8c45-45c2-b4d8-dfa0dd870377" configVersion="85a0022194df164cbcbcdeb9a3ab64c700000000">
+			<Metadata name="Document.Поступление.TabularSection.Товары.Attribute.Количество" id="74d3595b-1fd8-42ad-a7b6-3c4087d1f9e4"/>
+			<Metadata name="Document.Поступление.TabularSection.Товары" id="7d88c241-63cc-4711-bd53-ab6bb90dad2b"/>
+			<Metadata name="Document.Поступление.TabularSection.Товары.Attribute.СрокГодности" id="a2db541d-60ee-41ce-82a6-7f5d651f0fea"/>
+			<Metadata name="Document.Поступление.TabularSection.Товары.Attribute.Товар" id="f73e05a4-5992-4ce2-b299-d332461c873f"/>
+		</Metadata>
+		<Metadata name="Document.Поступление.ObjectModule" id="86fc7da6-8c45-45c2-b4d8-dfa0dd870377.0" configVersion="06da5fffcad34b43afc822e52a8a1f7800000000"/>
+		<Metadata name="Document.Продажа" id="f01faa16-f617-42bb-b715-0556da2a92ca" configVersion="c0f6c82b8a33a541af972cc7eceea42900000000">
+			<Metadata name="Document.Продажа.TabularSection.Товары.Attribute.Сумма" id="155ccd67-21dd-421b-af3c-4ce2ca8b0521"/>
+			<Metadata name="Document.Продажа.TabularSection.Товары.Attribute.Товар" id="55fbb767-9446-4c40-83c1-03968ace7d2c"/>
+			<Metadata name="Document.Продажа.TabularSection.Товары.Attribute.СрокГодности" id="635962a3-8b13-46d3-83c8-1a78bd2e3bd6"/>
+			<Metadata name="Document.Продажа.TabularSection.Товары.Attribute.Количество" id="852d583c-5dd2-4baa-b625-321a63696751"/>
+			<Metadata name="Document.Продажа.TabularSection.Товары" id="f08890cb-9cf3-4c4a-8da8-3571dd8e3b0f"/>
+		</Metadata>
+		<Metadata name="Document.Продажа.ObjectModule" id="f01faa16-f617-42bb-b715-0556da2a92ca.0" configVersion="e221ba950ed0b143ac046f5972375ab400000000"/>
+		<Metadata name="Document.Списание" id="4dce9b33-0e79-4818-802d-f965baa08655" configVersion="c4b3fc46b999df488b9f00bb227f092800000000">
+			<Metadata name="Document.Списание.TabularSection.Товары.Attribute.Количество" id="09713c03-db61-418a-a319-4684faec688b"/>
+			<Metadata name="Document.Списание.TabularSection.Товары.Attribute.Товар" id="5284c873-cdc4-4bd5-b5aa-92e4c567aa54"/>
+			<Metadata name="Document.Списание.TabularSection.Товары.Attribute.СрокГодности" id="de6961ea-1d63-4d0b-bbe3-285ba0520f40"/>
+			<Metadata name="Document.Списание.TabularSection.Товары" id="f8a79e4e-9394-4524-bcf3-f749b266d1f5"/>
+		</Metadata>
+		<Metadata name="Document.Списание.Form.ФормаДокумента" id="9a35ad8d-0305-405b-83d9-a5d53cb761e8" configVersion="70539e7b8cf9aa4a92873ad4ff5585ce00000000"/>
+		<Metadata name="Document.Списание.Form.ФормаДокумента.Form" id="9a35ad8d-0305-405b-83d9-a5d53cb761e8.0" configVersion="2cd61fea3d2fc54ba3aca0266395847300000000"/>
+		<Metadata name="Document.Списание.ObjectModule" id="4dce9b33-0e79-4818-802d-f965baa08655.0" configVersion="e9717140ae9c9747b510b5df95bf9fdf00000000"/>
+		<Metadata name="Language.Русский" id="d581ed32-295f-4d1a-b21b-600a82878c8c" configVersion="3938ae0f224e9340a872010ff3a8509600000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

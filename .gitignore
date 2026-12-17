@@ -1,0 +1,14 @@
+# 1C binary & temporary files
+*.1CD
+*.1cd
+*.dt
+*.cf
+*.cfu
+*.log
+*.tmp
+*.cfl
+1Cv8.1CD
+1Cv8Log/
+1Cv8FTxt/
+.DS_Store
+Thumbs.db

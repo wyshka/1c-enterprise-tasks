@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.ОстаткиТоваров" id="559f747e-294a-40ab-af3b-89b4a6b134d3" configVersion="53ae8acefa1b0648a5da0523723c1b1f00000000">
+			<Metadata name="AccumulationRegister.ОстаткиТоваров.Resource.Количество" id="5dbc509e-df10-462d-85eb-dbd6e5612dcc"/>
+			<Metadata name="AccumulationRegister.ОстаткиТоваров.Dimension.Товар" id="ef83538e-5b8f-424d-85c3-bd1fcd46d581"/>
+		</Metadata>
+		<Metadata name="AccumulationRegister.РезервТоваров" id="abc77a66-76e0-4a24-9e72-11e7bdb31655" configVersion="9616f91fcac6ca43bb67c817f8c7845200000000">
+			<Metadata name="AccumulationRegister.РезервТоваров.Dimension.Товар" id="3089d13b-07f2-4902-b565-095e233abdb9"/>
+			<Metadata name="AccumulationRegister.РезервТоваров.Resource.Количество" id="4b8aaa77-e064-4772-9877-9a22e79a07dd"/>
+			<Metadata name="AccumulationRegister.РезервТоваров.Dimension.Покупатель" id="8266192d-bc94-4913-b154-014a811ba708"/>
+		</Metadata>
+		<Metadata name="Catalog.Покупатели" id="b4fd21d5-6b1a-47d2-bda7-507395d24c8f" configVersion="bc0d070d08a8054c882a80c42bda01e400000000"/>
+		<Metadata name="Catalog.Товары" id="7d799119-2dfd-4bc1-9cbf-254fa61c8f27" configVersion="0d4452a6941f5c43b7cdd31c6f4cf94900000000"/>
+		<Metadata name="Configuration.Конфигурация" id="9d7b0994-bead-4270-a345-f3de3c349052" configVersion="31225801f6be8b4fa37a1805707602af00000000"/>
+		<Metadata name="Document.ПоступлениеТовара" id="52eb5f37-4c26-4daf-9d7d-0709a05985fa" configVersion="2d58400e4fb4724ca3eb271efdd337c700000000">
+			<Metadata name="Document.ПоступлениеТовара.TabularSection.Товары" id="50dd780f-ca49-4cff-aa56-0f0a3685d357"/>
+			<Metadata name="Document.ПоступлениеТовара.TabularSection.Товары.Attribute.Количество" id="6cdf94db-b387-4599-99b0-921b6f6c2d88"/>
+			<Metadata name="Document.ПоступлениеТовара.TabularSection.Товары.Attribute.Товар" id="e50aca02-0d60-43c4-8fff-366e11a77e8a"/>
+		</Metadata>
+		<Metadata name="Document.ПоступлениеТовара.ObjectModule" id="52eb5f37-4c26-4daf-9d7d-0709a05985fa.0" configVersion="9f44d79fd1451447b240c3d823372f2300000000"/>
+		<Metadata name="Document.ПродажаТовара" id="0f5c747a-0784-4624-bda1-a164ff06bea9" configVersion="33ac22e895767149920194117806d7cc00000000">
+			<Metadata name="Document.ПродажаТовара.Attribute.Покупатель" id="044e8cfc-50bf-423c-ab06-64d603200cc3"/>
+			<Metadata name="Document.ПродажаТовара.TabularSection.Товары.Attribute.Количество" id="258f978c-ce1d-4401-af76-108c48876a4d"/>
+			<Metadata name="Document.ПродажаТовара.Command.Печать" id="535e05b1-81a8-4f38-882a-418b50131d66"/>
+			<Metadata name="Document.ПродажаТовара.TabularSection.Товары.Attribute.Товар" id="53e1dcee-046c-4ca5-8da2-b7b47371116e"/>
+			<Metadata name="Document.ПродажаТовара.TabularSection.Товары" id="6d6a98d4-3b1f-4839-a7c9-199e5302f161"/>
+		</Metadata>
+		<Metadata name="Document.ПродажаТовара.Command.Печать.CommandModule" id="535e05b1-81a8-4f38-882a-418b50131d66.2" configVersion="7cf272949035a64e804b169145db55e500000000"/>
+		<Metadata name="Document.ПродажаТовара.ManagerModule" id="0f5c747a-0784-4624-bda1-a164ff06bea9.2" configVersion="dc9f0ff99b7ef846bf4be5d0360ea9ce00000000"/>
+		<Metadata name="Document.ПродажаТовара.ObjectModule" id="0f5c747a-0784-4624-bda1-a164ff06bea9.0" configVersion="7485ffd006609141ba0486ab1e57775500000000"/>
+		<Metadata name="Document.ПродажаТовара.Template.Печать" id="7773cf53-feb1-4359-9429-442ef193f5b0" configVersion="731785b83f59314da0979e96d20edc9f00000000"/>
+		<Metadata name="Document.ПродажаТовара.Template.Печать.Template" id="7773cf53-feb1-4359-9429-442ef193f5b0.0" configVersion="254ac0f6d1344343844b10ca6888a7b000000000"/>
+		<Metadata name="Document.РезервТоваров" id="493ce1e9-3f02-41a8-bdaf-02c53fe6ba86" configVersion="1b3a6887e4e23c47b3d399987ece2ed600000000">
+			<Metadata name="Document.РезервТоваров.TabularSection.Товары.Attribute.Товар" id="024d0a7b-5f4c-4cf8-ab8b-835d5f62009d"/>
+			<Metadata name="Document.РезервТоваров.TabularSection.Товары" id="150b7a0e-ac71-483e-9441-e5e97df7e703"/>
+			<Metadata name="Document.РезервТоваров.TabularSection.Товары.Attribute.Количество" id="48eb06c1-e8d6-4dba-9ebb-7605214d1c75"/>
+			<Metadata name="Document.РезервТоваров.Attribute.Покупатель" id="88cd9c4e-1db2-4905-bcca-0a0950f71a93"/>
+		</Metadata>
+		<Metadata name="Document.РезервТоваров.ObjectModule" id="493ce1e9-3f02-41a8-bdaf-02c53fe6ba86.0" configVersion="1cc1462707771d4ea27b8c9f85ee76ca00000000"/>
+		<Metadata name="Language.Русский" id="552f6b84-bb11-4beb-9307-581131832eeb" configVersion="6172dbeb1cb42847a8fd4c5dbd147add00000000"/>
+		<Metadata name="Report.ОтчетПоТоварам" id="69e6d89f-6c29-4ce9-83fa-5580935cb40f" configVersion="82b15d2ae335f44dac3662b7a248cbf900000000"/>
+		<Metadata name="Report.ОтчетПоТоварам.Template.ОсновнаяСхемаКомпоновкиДанных" id="0d696e96-8ecf-4514-8cb6-3e8de1313517" configVersion="1c12314395a0fa42a16249d900d5b6da00000000"/>
+		<Metadata name="Report.ОтчетПоТоварам.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="0d696e96-8ecf-4514-8cb6-3e8de1313517.0" configVersion="486e2be3ac566148811eb93ba15c547e00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
